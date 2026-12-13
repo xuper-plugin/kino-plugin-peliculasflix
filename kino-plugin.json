@@ -1,9 +1,12 @@
 {
   "id": "peliculasflix",
   "name": "PeliculasFlix",
-  "version": "0.7.8",
+  "version": "0.7.9",
   "telemetry": true,
-  "apiVersion": 30,
+  "apiVersion": 31,
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ],
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas en español latino, castellano o subtituladas de pelisflixhd.love, con slider, géneros y buscador.",
@@ -269,6 +272,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "4c208087c6c93f0a3bba1f6fc9aa14e099b2d1e3e2b7712bc57d82173677cf747805a6a8c151a3bd5b9b2a343880642c26d2ada1ce98c42c09a6d61b9c6a8c00"
+    "value": "432882b60353deafc6096ab90a3fce462ab0bba9b5d2ddb306474c82a2efe355358a7215194bf7f9b88c54af54d1e05f588cde09820b78da745510e0645b100a"
   }
 }

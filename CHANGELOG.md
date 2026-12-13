@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.9
+
+- Kit de Kino al día (apiVersion 31) e instala Kino Resolver junto con el plugin (bundles)
+
 ## 0.7.7
 
 - Home rows carry their type for Kino's Home by categories: the latest and the popular films are Películas, a new Familia row is Infantil (the site has no series and no anime)

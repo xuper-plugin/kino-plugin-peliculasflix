@@ -303,7 +303,7 @@ test("Kino drops nothing of any tree or answer: phone and TV, Spanish and Englis
         searching: await s.screen({ state: { ...state, searching: true }, device, installed }),
       };
       for (const [name, tree] of Object.entries(trees)) {
-        const r = kit.checkScreenTree(fold(tree), lang, undefined, { apiVersion: 30, settings: SETTINGS });
+        const r = kit.checkScreenTree(fold(tree), lang, undefined, { apiVersion: 31, settings: SETTINGS });
         assert.deepEqual(r.dropped, [], `${device}/${lang}/${name}`);
       }
       for (const [name, ev] of [["search", { name: "search", value: "dune", state: {}, device }], ["openSettings", { name: "openSettings", state: {} }], ["tab", { name: "tab", value: "b", state }], ["searchOpened", { name: "searchOpened", state }], ["searchClosed", { name: "searchClosed", state: { ...state, searching: true } }]]) {
