@@ -1,7 +1,7 @@
 {
   "id": "peliculasflix",
   "name": "PeliculasFlix",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "telemetry": true,
   "apiVersion": 31,
   "bundles": [
@@ -272,6 +272,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "4bec2fb1fac12130219a2a804d6e2c0cdfe246eb025008bccc13b10f0311925f9ff359f497b6259df5cec2ddfd69b0d6ab0ebc2a5609fd0b00075e766f405f01"
+    "value": "19e2f5a37eef31c3d096729d28f2a20e74ba6b4e50a1f6bc480b384cc9f87f7eba8475aec9002118e9474d1a0da53e9d0247e8b1ede4e48b737092572b420902"
   }
 }

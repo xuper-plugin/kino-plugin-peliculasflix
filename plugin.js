@@ -5,7 +5,7 @@ var HLS_MIME = "application/vnd.apple.mpegurl";
 var kino_plugin_default = {
   id: "peliculasflix",
   name: "PeliculasFlix",
-  version: "0.8.0",
+  version: "0.8.1",
   telemetry: true,
   apiVersion: 31,
   bundles: [
@@ -276,7 +276,7 @@ var kino_plugin_default = {
   },
   signature: {
     authorKey: "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    value: "4976e885d5faac017f3cd741172f66a7f78de459db79d6937fe49361d642eabe6b764940523e7a26a2211ab7954824d8d14595197829fa3e1f06f18951349b0e"
+    value: "4bec2fb1fac12130219a2a804d6e2c0cdfe246eb025008bccc13b10f0311925f9ff359f497b6259df5cec2ddfd69b0d6ab0ebc2a5609fd0b00075e766f405f01"
   }
 };
 
@@ -959,6 +959,7 @@ function tgWelcomeView(ctx) {
   return { type: "SingleChildScrollView", key: "tgWelcome", flex: 1, children: [{
     type: "Column",
     key: "tgWelcomeColumn",
+    fill: true,
     padding: { compact: 16, expanded: 24 },
     gap: 16,
     crossAxisAlignment: "center",
@@ -988,6 +989,7 @@ function tgHandle(event, k) {
 function tgDecorate(tree, ctx) {
   const t2 = tgOf(ctx);
   if (!t2 || !t2.fab && !t2.welcome || !tree || typeof tree !== "object") return tree;
+  if (!t2.welcome && ctx && ctx.device === "tv") return tree;
   if (t2.welcome) {
     return {
       type: "Scaffold",
